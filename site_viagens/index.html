@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buenas Viagens! - Explore o mundo com os melhores pacotes de viagem para Europa. Barcelona, Porto, Milão, Londres, Paris e muito mais.">
+  <title>Buenas Viagens! | Explore o Mundo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <a href="#" class="header__logo">Buenas Viagens!</a>
+    <nav class="header__nav" id="main-nav">
+      <a href="#">Home</a>
+      <a href="#intro">Passeios</a>
+      <a href="#destinations">Destinos</a>
+      <a href="#testimonials">Avaliações</a>
+    </nav>
+    <button class="header__hamburger" id="hamburger-btn" aria-label="Menu de navegação">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <img src="img/hero.png" alt="Paisagem montanhosa deslumbrante" class="hero__bg">
+    <div class="hero__overlay"></div>
+    <h1 class="hero__heading">EXPLORE O MUNDO!</h1>
+    <form class="search-widget" id="search-widget">
+      <div class="search-widget__group">
+        <label class="search-widget__label" for="destination-input">Para onde vamos?</label>
+        <input type="text" id="destination-input" class="search-widget__input" placeholder="Destino">
+      </div>
+      <div class="search-widget__group">
+        <label class="search-widget__label" for="departure-date">Quando?</label>
+        <input type="date" id="departure-date" class="search-widget__input" placeholder="dd/mm/aaaa">
+      </div>
+      <div class="search-widget__group">
+        <label class="search-widget__label" for="return-date">Retorno</label>
+        <input type="date" id="return-date" class="search-widget__input" placeholder="dd/mm/aaaa">
+      </div>
+      <button type="submit" class="search-widget__btn" id="search-btn">Buscar</button>
+    </form>
+  </section>
+
+  <!-- ========== INTRO ========== -->
+  <section class="intro reveal" id="intro">
+    <div class="intro__content">
+      <h2 class="intro__pretitle">Próximos Passeios & Destinos</h2>
+      <hr class="intro__divider">
+      <p class="intro__text">
+        Eligendi, unde neque libero, ab officia laboriosam alias consequuntur laborum eveniet ipsa ex! Rerum architecto dolorum totam quae, magni minima at vero quas voluptas laboriosam autem accusamus nulla eaque officia ipsum distinctio, et inventore facilis vitae consequatur quod omnis voluptates ipsa? Libero inventore dolores necessitatibus omnis voluptate. Sit, officia accusantium consequatur commodi eum deleniti et dolores deserunt accusamus cupiditate animi recusandae assumenda. Similique, eveniet.
+      </p>
+      <a href="#destinations" class="intro__btn" id="saiba-mais-intro">Saiba mais</a>
+    </div>
+    <div class="intro__gallery">
+      <img src="img/travel_beach.png" alt="Casal viajando na praia" loading="lazy">
+      <img src="img/travel_cliff.png" alt="Viajantes no penhasco" loading="lazy">
+      <img src="img/travel_photographer.png" alt="Fotógrafa viajante" loading="lazy">
+      <img src="img/travel_sunset.png" alt="Viajante no pôr do sol" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ========== DESTINATIONS ========== -->
+  <section class="destinations" id="destinations">
+    <h2 class="destinations__title reveal">Para onde você quer viajar?</h2>
+    <div class="destinations__grid">
+
+      <!-- Barcelona -->
+      <article class="card reveal" id="card-barcelona">
+        <div class="card__img-wrapper">
+          <img src="img/barcelona.png" alt="Barcelona, Espanha" class="card__img" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__location">Barcelona<span>, Espanha</span></h3>
+          <p class="card__desc">Pariatur autem harum ratione eveniet porro quidem distinctio, laudantium ducimus ipsam temporibus.</p>
+          <div class="card__footer">
+            <div>
+              <span class="card__price">R$ 3.900,00</span>
+              <span class="card__original-price">R$ 4.400,00</span>
+            </div>
+            <a href="#" class="card__btn">Saiba mais</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Porto -->
+      <article class="card reveal" id="card-porto">
+        <div class="card__img-wrapper">
+          <img src="img/porto.png" alt="Porto, Portugal" class="card__img" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__location">Porto<span>, Portugal</span></h3>
+          <p class="card__desc">Pariatur autem harum ratione eveniet porro quidem distinctio, laudantium ducimus ipsam temporibus.</p>
+          <div class="card__footer">
+            <div>
+              <span class="card__price">R$ 3.700,00</span>
+              <span class="card__original-price">R$ 4.300,00</span>
+            </div>
+            <a href="#" class="card__btn">Saiba mais</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Milão -->
+      <article class="card reveal" id="card-milan">
+        <div class="card__img-wrapper">
+          <img src="img/milan.png" alt="Milão, Itália" class="card__img" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__location">Milão<span>, Itália</span></h3>
+          <p class="card__desc">Pariatur autem harum ratione eveniet porro quidem distinctio, laudantium ducimus ipsam temporibus.</p>
+          <div class="card__footer">
+            <div>
+              <span class="card__price">R$ 3.500,00</span>
+              <span class="card__original-price">R$ 4.200,00</span>
+            </div>
+            <a href="#" class="card__btn">Saiba mais</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Londres -->
+      <article class="card reveal" id="card-london">
+        <div class="card__img-wrapper">
+          <img src="img/london.png" alt="Londres, Inglaterra" class="card__img" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__location">Londres<span>, Inglaterra</span></h3>
+          <p class="card__desc">Pariatur autem harum ratione eveniet porro quidem distinctio, laudantium ducimus ipsam temporibus.</p>
+          <div class="card__footer">
+            <div>
+              <span class="card__price">R$ 4.200,00</span>
+              <span class="card__original-price">R$ 4.900,00</span>
+            </div>
+            <a href="#" class="card__btn">Saiba mais</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Lauterbrunnen -->
+      <article class="card reveal" id="card-lauterbrunnen">
+        <div class="card__img-wrapper">
+          <img src="img/lauterbrunnen.png" alt="Lauterbrunnen, Suíça" class="card__img" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__location">Lauterbrunnen<span>, Suíça</span></h3>
+          <p class="card__desc">Pariatur autem harum ratione eveniet porro quidem distinctio, laudantium ducimus ipsam temporibus.</p>
+          <div class="card__footer">
+            <div>
+              <span class="card__price">R$ 3.900,00</span>
+              <span class="card__original-price">R$ 4.300,00</span>
+            </div>
+            <a href="#" class="card__btn">Saiba mais</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Paris -->
+      <article class="card reveal" id="card-paris">
+        <div class="card__img-wrapper">
+          <img src="img/paris.png" alt="Paris, França" class="card__img" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__location">Paris<span>, França</span></h3>
+          <p class="card__desc">Pariatur autem harum ratione eveniet porro quidem distinctio, laudantium ducimus ipsam temporibus.</p>
+          <div class="card__footer">
+            <div>
+              <span class="card__price">R$ 4.500,00</span>
+              <span class="card__original-price">R$ 5.300,00</span>
+            </div>
+            <a href="#" class="card__btn">Saiba mais</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials reveal" id="testimonials">
+    <h2 class="testimonials__title">Avaliações dos Clientes</h2>
+    <blockquote class="testimonials__quote">
+      "Facilis nemo molestias eum eligendi assumenda consequuntur, alias cumque fugit tenetur laudantium in dolores delectus temporibus magni quae est quaerat, deleniti repellat provident veniam reiciendis atque neque! Optio eaque eveniet accusantium nesciunt omnis eum quidem sint odio molestiae dolore est aut laborum laudantium voluptates, rerum, architecto et."
+    </blockquote>
+    <div class="testimonials__slider">
+      <button class="testimonials__arrow" id="testimonial-prev" aria-label="Anterior">&#8249;</button>
+      <div class="testimonials__profile">
+        <img src="img/patricia.png" alt="Patricia, Jornalista" class="testimonials__avatar">
+        <p class="testimonials__author"><strong><em>Patricia</em></strong>, Jornalista</p>
+      </div>
+      <button class="testimonials__arrow" id="testimonial-next" aria-label="Próximo">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="footer__grid">
+
+      <!-- Brand Column -->
+      <div class="footer__brand">
+        <div class="footer__brand-logo">Buenas Viagens!</div>
+        <p class="footer__brand-name">Buenas Viagens & Turismo S.A.</p>
+        <p class="footer__brand-address">Avenida da Boa Vista, 1234 Porto, Portugal</p>
+        <p class="footer__copyright">Buenas Viagens & Turismo S.A. &copy; Todos os direitos reservados 2024</p>
+      </div>
+
+      <!-- Partners Column -->
+      <div class="footer__partners">
+        <h3 class="footer__heading">Nossos Parceiros</h3>
+        <div class="footer__partners-list">
+          <a href="#">Consectetur Adipisicing</a>
+          <a href="#">Pariatur Autem Harum</a>
+          <a href="#">Distinctio Laudantium Ducimus</a>
+          <a href="#">Temporibus Vel Magnam</a>
+          <a href="#">Commodi Sed Quaerat</a>
+          <a href="#">Quas Perspiciatis Blanditiis</a>
+          <a href="#">Aspernatur</a>
+        </div>
+      </div>
+
+      <!-- Newsletter & Social Column -->
+      <div class="footer__right">
+        <h3 class="footer__heading">Assine a Nossa Newsletter</h3>
+        <form class="footer__newsletter-form" id="newsletter-form">
+          <input type="email" class="footer__newsletter-input" id="newsletter-email" placeholder="Informe seu E-mail" required>
+          <button type="submit" class="footer__newsletter-btn" id="newsletter-submit">Enviar</button>
+        </form>
+
+        <h3 class="footer__heading">Siga Nossas Redes Sociais</h3>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" id="social-facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" id="social-instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" id="social-twitter" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
